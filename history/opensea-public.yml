@@ -1,7 +1,7 @@
 url: https://opensea.io/
-status: up
-code: 200
-responseTime: 1268
-lastUpdated: 2026-12-30T21:31:49.759Z
+status: down
+code: 403
+responseTime: 15
+lastUpdated: 2026-12-31T03:20:53.197Z
 startTime: 2026-05-05T13:54:43.689Z
 generator: Upptime <https://github.com/upptime/upptime>
